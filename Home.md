@@ -1,1 +1,1 @@
-Welcome to the PaperCubes wiki!
+- [Supported blocks](https://github.com/FlorianFe/PaperCubes/wiki/Supported-blocks)
