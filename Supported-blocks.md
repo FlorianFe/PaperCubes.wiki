@@ -4,6 +4,10 @@ Everything that is **not** on this list, will be interpreted as a block of **air
 
 <table>
   <tr>
+    <th>ID</th>
+    <th>Name</th>
+  </tr>
+  <tr>
     <td>1</td>
     <td>stone</td>
   </tr>
